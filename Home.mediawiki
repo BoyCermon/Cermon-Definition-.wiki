@@ -2,20 +2,20 @@ Welcome to the Cermon Definition Wiki!
 
 We're glad you're interested in learning more about the Cermon concept. This wiki aims to provide a comprehensive understanding of what it means to be a Cermon, including its definition, characteristics, history, and examples.
 
-*Cermon Definition*
+Cermon Definitio
 A visionary individual who possesses a unique ability to foresee and shape the future.
 
-*Table of Contents*
-- #definition
-- #characteristics
-- #history
-- #examples
+Table of Contents
+- definition
+- characteristics
+- history
+- examples
 
-*Definition*
+Definition
 
 A Cermon is an individual who thinks deeply, challenges the status quo, and inspires others to work towards a common goal.
 
-*Characteristics*
+Characteristics
 
 - Visionary thinking
 - Strategic planning
@@ -26,11 +26,12 @@ A Cermon is an individual who thinks deeply, challenges the status quo, and insp
 
 The term "Cermon" originated from the concept of a visionary individual who can foresee and shape the future.
 
-*Examples of Cermons in Various Fields*
+Examples of Cermons in Various Fields
 
 - Business: Steve Jobs, Elon Musk
 - Science: Albert Einstein, Marie Curie
 - Art: Leonardo da Vinci, Pablo Picasso
 
-*Purpose*
+Purpose
+
 This repository aims to establish a clear understanding of the Cermon concept, providing a foundation for further discussion, research, and inspiration.
